@@ -3,7 +3,7 @@
 A ride-booking iOS app built with Swift, UIKit, MapKit and Firebase. Riders request trips on a live map, and drivers view and accept them. Inspired by Uber.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/50784573/105034607-11cdd700-5a9d-11eb-9193-716f06837119.jpg" alt="HopOn app screenshots"/>
+  <img src="shot 1x.jpeg" alt="HopOn app screenshots"/>
 </p>
 
 ## Features
